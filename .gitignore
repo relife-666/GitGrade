@@ -38,3 +38,11 @@ yarn-error.log*
 /.wrangler/
 /outputs/
 /work/
+
+# Unused starter examples retained only in the local build workspace.
+/db/
+/drizzle/
+/examples/
+/tests/
+/drizzle.config.ts
+/eslint.config.mjs
