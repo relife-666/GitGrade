@@ -43,6 +43,9 @@ yarn-error.log*
 /db/
 /drizzle/
 /examples/
-/tests/
 /drizzle.config.ts
 /eslint.config.mjs
+
+# Local diagnostics and preview logs are never part of the application source.
+/.codex-start.*.log
+/gcm-diagnose.log
